@@ -1,0 +1,4330 @@
+[
+ {
+  "number": "1",
+  "title": "Short title, commencement and application",
+  "spans": [
+   [
+    16,
+    616,
+    2434
+   ]
+  ]
+ },
+ {
+  "number": "2",
+  "title": "Definitions",
+  "spans": [
+   [
+    16,
+    2435,
+    3079
+   ],
+   [
+    17,
+    0,
+    3603
+   ],
+   [
+    18,
+    0,
+    3717
+   ],
+   [
+    19,
+    0,
+    3816
+   ],
+   [
+    20,
+    0,
+    2079
+   ]
+  ]
+ },
+ {
+  "number": "3",
+  "title": "General explanations",
+  "spans": [
+   [
+    20,
+    2080,
+    3700
+   ],
+   [
+    21,
+    0,
+    3443
+   ]
+  ]
+ },
+ {
+  "number": "4",
+  "title": "Punishments",
+  "spans": [
+   [
+    21,
+    3561,
+    3722
+   ],
+   [
+    22,
+    0,
+    226
+   ]
+  ]
+ },
+ {
+  "number": "5",
+  "title": "Commutation of sentence",
+  "spans": [
+   [
+    22,
+    227,
+    1026
+   ]
+  ]
+ },
+ {
+  "number": "6",
+  "title": "Fractions of terms of punishment",
+  "spans": [
+   [
+    22,
+    1027,
+    1230
+   ]
+  ]
+ },
+ {
+  "number": "7",
+  "title": "Sentence may be (in certain cases of imprisonment) wholly or partly rigorous or simple",
+  "spans": [
+   [
+    22,
+    1231,
+    1695
+   ]
+  ]
+ },
+ {
+  "number": "8",
+  "title": "Amount of fine, liability in default of payment of fine, etc",
+  "spans": [
+   [
+    22,
+    1696,
+    3497
+   ],
+   [
+    23,
+    0,
+    1941
+   ]
+  ]
+ },
+ {
+  "number": "9",
+  "title": "Limit of punishment of offence made up of several offences",
+  "spans": [
+   [
+    23,
+    1942,
+    3440
+   ]
+  ]
+ },
+ {
+  "number": "10",
+  "title": "Punishment of person guilty of one of several offences, judgment stating that it is doubtful of which",
+  "spans": [
+   [
+    23,
+    3441,
+    3873
+   ]
+  ]
+ },
+ {
+  "number": "11",
+  "title": "Solitary confinement",
+  "spans": [
+   [
+    23,
+    3874,
+    4072
+   ],
+   [
+    24,
+    0,
+    548
+   ]
+  ]
+ },
+ {
+  "number": "12",
+  "title": "Limit of solitary confinement",
+  "spans": [
+   [
+    24,
+    549,
+    1066
+   ]
+  ]
+ },
+ {
+  "number": "13",
+  "title": "Enhanced punishment for certain offences after previous conviction",
+  "spans": [
+   [
+    24,
+    1067,
+    1620
+   ]
+  ]
+ },
+ {
+  "number": "14",
+  "title": "Act done by a person bound, or by mistake of fact believing himself bound, by law",
+  "spans": [
+   [
+    24,
+    1740,
+    2409
+   ]
+  ]
+ },
+ {
+  "number": "15",
+  "title": "Act of Judge when acting judicially",
+  "spans": [
+   [
+    24,
+    2410,
+    2626
+   ]
+  ]
+ },
+ {
+  "number": "16",
+  "title": "Act done pursuant to judgment or order of Court",
+  "spans": [
+   [
+    24,
+    2627,
+    3035
+   ]
+  ]
+ },
+ {
+  "number": "17",
+  "title": "Act done by a person justified, or by mistake of fact believing himself justified, by law",
+  "spans": [
+   [
+    24,
+    3036,
+    3420
+   ],
+   [
+    25,
+    0,
+    359
+   ]
+  ]
+ },
+ {
+  "number": "18",
+  "title": "Accident in doing a lawful act",
+  "spans": [
+   [
+    25,
+    360,
+    864
+   ]
+  ]
+ },
+ {
+  "number": "19",
+  "title": "Act likely to cause harm, but done without criminal intent, and to prevent other harm",
+  "spans": [
+   [
+    25,
+    865,
+    2730
+   ]
+  ]
+ },
+ {
+  "number": "20",
+  "title": "Act of a child under seven years of age",
+  "spans": [
+   [
+    25,
+    2731,
+    2852
+   ]
+  ]
+ },
+ {
+  "number": "21",
+  "title": "Act of a child above seven and under twelve years of age of immature understanding",
+  "spans": [
+   [
+    25,
+    2853,
+    3178
+   ]
+  ]
+ },
+ {
+  "number": "22",
+  "title": "Act of a person of unsound mind",
+  "spans": [
+   [
+    25,
+    3179,
+    3439
+   ]
+  ]
+ },
+ {
+  "number": "23",
+  "title": "Act of a person incapable of judgment by reason of intoxication caused against his will",
+  "spans": [
+   [
+    25,
+    3440,
+    3865
+   ]
+  ]
+ },
+ {
+  "number": "24",
+  "title": "Offence requiring a particular intent or knowledge committed by one who is intoxicated",
+  "spans": [
+   [
+    25,
+    3866,
+    4335
+   ]
+  ]
+ },
+ {
+  "number": "25",
+  "title": "Act not intended and not known to be likely to cause death or grievous hurt, done by consent",
+  "spans": [
+   [
+    26,
+    0,
+    921
+   ]
+  ]
+ },
+ {
+  "number": "26",
+  "title": "Act not intended to cause death, done by consent in good faith for person’s benefit",
+  "spans": [
+   [
+    26,
+    922,
+    1722
+   ]
+  ]
+ },
+ {
+  "number": "27",
+  "title": "Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian",
+  "spans": [
+   [
+    26,
+    1723,
+    3284
+   ]
+  ]
+ },
+ {
+  "number": "28",
+  "title": "Consent known to be given under fear or misconception",
+  "spans": [
+   [
+    26,
+    3285,
+    4007
+   ]
+  ]
+ },
+ {
+  "number": "29",
+  "title": "Exclusion of acts which are offences independently of harm caused",
+  "spans": [
+   [
+    27,
+    0,
+    769
+   ]
+  ]
+ },
+ {
+  "number": "30",
+  "title": "Act done in good faith for benefit of a person without consent",
+  "spans": [
+   [
+    27,
+    770,
+    3244
+   ]
+  ]
+ },
+ {
+  "number": "31",
+  "title": "Communication made in good faith",
+  "spans": [
+   [
+    27,
+    3245,
+    3505
+   ],
+   [
+    28,
+    0,
+    252
+   ]
+  ]
+ },
+ {
+  "number": "32",
+  "title": "Act to which a person is compelled by threats",
+  "spans": [
+   [
+    28,
+    253,
+    1427
+   ]
+  ]
+ },
+ {
+  "number": "33",
+  "title": "Act causing slight harm",
+  "spans": [
+   [
+    28,
+    1428,
+    1693
+   ]
+  ]
+ },
+ {
+  "number": "34",
+  "title": "Things done in private defence",
+  "spans": [
+   [
+    28,
+    1762,
+    1886
+   ]
+  ]
+ },
+ {
+  "number": "35",
+  "title": "Right of private defence of body and of property",
+  "spans": [
+   [
+    28,
+    1887,
+    2438
+   ]
+  ]
+ },
+ {
+  "number": "36",
+  "title": "Right of private defence against act of a person of unsound mind, etc",
+  "spans": [
+   [
+    28,
+    2439,
+    3462
+   ]
+  ]
+ },
+ {
+  "number": "37",
+  "title": "Acts against which there is no right of private defence",
+  "spans": [
+   [
+    28,
+    3463,
+    3845
+   ],
+   [
+    29,
+    0,
+    1207
+   ]
+  ]
+ },
+ {
+  "number": "38",
+  "title": "When right of private defence of body extends to causing death",
+  "spans": [
+   [
+    29,
+    1208,
+    2491
+   ]
+  ]
+ },
+ {
+  "number": "39",
+  "title": "When such right extends to causing any harm other than death",
+  "spans": [
+   [
+    29,
+    2492,
+    2882
+   ]
+  ]
+ },
+ {
+  "number": "40",
+  "title": "Commencement and continuance of right of private defence of body",
+  "spans": [
+   [
+    29,
+    2883,
+    3248
+   ]
+  ]
+ },
+ {
+  "number": "41",
+  "title": "When right of private defence of property extends to causing death",
+  "spans": [
+   [
+    29,
+    3249,
+    3971
+   ],
+   [
+    30,
+    0,
+    221
+   ]
+  ]
+ },
+ {
+  "number": "42",
+  "title": "When such right extends to causing any harm other than death",
+  "spans": [
+   [
+    30,
+    222,
+    725
+   ]
+  ]
+ },
+ {
+  "number": "43",
+  "title": "Commencement and continuance of right of private defence of property",
+  "spans": [
+   [
+    30,
+    726,
+    1702
+   ]
+  ]
+ },
+ {
+  "number": "44",
+  "title": "Right of private defence against deadly assault when there is risk of harm to innocent person",
+  "spans": [
+   [
+    30,
+    1703,
+    2471
+   ]
+  ]
+ },
+ {
+  "number": "45",
+  "title": "Abetment of a thing",
+  "spans": [
+   [
+    30,
+    2664,
+    3713
+   ],
+   [
+    31,
+    0,
+    238
+   ]
+  ]
+ },
+ {
+  "number": "46",
+  "title": "Abettor",
+  "spans": [
+   [
+    31,
+    239,
+    3914
+   ],
+   [
+    32,
+    0,
+    693
+   ]
+  ]
+ },
+ {
+  "number": "47",
+  "title": "Abetment in India of offences outside India",
+  "spans": [
+   [
+    32,
+    694,
+    1123
+   ]
+  ]
+ },
+ {
+  "number": "48",
+  "title": "Abetment outside India for offence in India",
+  "spans": [
+   [
+    32,
+    1124,
+    1524
+   ]
+  ]
+ },
+ {
+  "number": "49",
+  "title": "Punishment of abetment if act abetted is committed in consequence and where no express provision is made for its punishment",
+  "spans": [
+   [
+    32,
+    1527,
+    2762
+   ]
+  ]
+ },
+ {
+  "number": "50",
+  "title": "Punishment of abetment if person abetted does act with different intention from that of abettor",
+  "spans": [
+   [
+    32,
+    2763,
+    3199
+   ]
+  ]
+ },
+ {
+  "number": "51",
+  "title": "Liability of abettor when one act abetted and different act done",
+  "spans": [
+   [
+    32,
+    3200,
+    3657
+   ],
+   [
+    33,
+    0,
+    1219
+   ]
+  ]
+ },
+ {
+  "number": "52",
+  "title": "Abettor when liable to cumulative punishment for act abetted and for act done",
+  "spans": [
+   [
+    33,
+    1220,
+    2116
+   ]
+  ]
+ },
+ {
+  "number": "53",
+  "title": "Liability of abettor for an effect caused by act abetted different from that intended by abettor",
+  "spans": [
+   [
+    33,
+    2117,
+    3032
+   ]
+  ]
+ },
+ {
+  "number": "54",
+  "title": "Abettor present when offence is committed",
+  "spans": [
+   [
+    33,
+    3033,
+    3335
+   ]
+  ]
+ },
+ {
+  "number": "55",
+  "title": "Abetment of offence punishable with death or imprisonment for life",
+  "spans": [
+   [
+    33,
+    3336,
+    4443
+   ],
+   [
+    34,
+    0,
+    107
+   ]
+  ]
+ },
+ {
+  "number": "56",
+  "title": "Abetment of offence punishable with imprisonment",
+  "spans": [
+   [
+    34,
+    108,
+    1743
+   ]
+  ]
+ },
+ {
+  "number": "57",
+  "title": "Abetting commission of offence by public or by more than ten persons",
+  "spans": [
+   [
+    34,
+    1744,
+    2396
+   ]
+  ]
+ },
+ {
+  "number": "58",
+  "title": "Concealing design to commit offence punishable with death or imprisonment for life",
+  "spans": [
+   [
+    34,
+    2397,
+    3632
+   ]
+  ]
+ },
+ {
+  "number": "59",
+  "title": "Public servant concealing design to commit offence which it is his duty to prevent",
+  "spans": [
+   [
+    34,
+    3633,
+    3828
+   ],
+   [
+    35,
+    0,
+    1549
+   ]
+  ]
+ },
+ {
+  "number": "60",
+  "title": "Concealing design to commit offence punishable with imprisonment",
+  "spans": [
+   [
+    35,
+    1550,
+    2297
+   ]
+  ]
+ },
+ {
+  "number": "61",
+  "title": "Criminal conspiracy",
+  "spans": [
+   [
+    35,
+    2363,
+    3568
+   ]
+  ]
+ },
+ {
+  "number": "62",
+  "title": "Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment",
+  "spans": [
+   [
+    36,
+    60,
+    1292
+   ]
+  ]
+ },
+ {
+  "number": "63",
+  "title": "Rape",
+  "spans": [
+   [
+    36,
+    1481,
+    3305
+   ],
+   [
+    37,
+    0,
+    616
+   ]
+  ]
+ },
+ {
+  "number": "64",
+  "title": "Punishment for rape",
+  "spans": [
+   [
+    37,
+    617,
+    3383
+   ],
+   [
+    38,
+    0,
+    671
+   ]
+  ]
+ },
+ {
+  "number": "65",
+  "title": "Punishment for rape in certain cases",
+  "spans": [
+   [
+    38,
+    672,
+    1794
+   ]
+  ]
+ },
+ {
+  "number": "66",
+  "title": "Punishment for causing death or resulting in persistent vegetative state of victim",
+  "spans": [
+   [
+    38,
+    1795,
+    2373
+   ]
+  ]
+ },
+ {
+  "number": "67",
+  "title": "Sexual intercourse by husband upon his wife during separation",
+  "spans": [
+   [
+    38,
+    2374,
+    2900
+   ]
+  ]
+ },
+ {
+  "number": "68",
+  "title": "Sexual intercourse by a person in authority",
+  "spans": [
+   [
+    38,
+    2901,
+    3784
+   ],
+   [
+    39,
+    0,
+    763
+   ]
+  ]
+ },
+ {
+  "number": "69",
+  "title": "Sexual intercourse by employing deceitful means, etc",
+  "spans": [
+   [
+    39,
+    764,
+    1315
+   ]
+  ]
+ },
+ {
+  "number": "70",
+  "title": "Gang rape",
+  "spans": [
+   [
+    39,
+    1316,
+    2590
+   ]
+  ]
+ },
+ {
+  "number": "71",
+  "title": "Punishment for repeat offenders",
+  "spans": [
+   [
+    39,
+    2591,
+    2978
+   ]
+  ]
+ },
+ {
+  "number": "72",
+  "title": "Disclosure of identity of victim of certain offences, etc",
+  "spans": [
+   [
+    39,
+    2979,
+    3930
+   ],
+   [
+    40,
+    0,
+    658
+   ]
+  ]
+ },
+ {
+  "number": "73",
+  "title": "Printing or publishing any matter relating to Court proceedings without permission",
+  "spans": [
+   [
+    40,
+    659,
+    1232
+   ]
+  ]
+ },
+ {
+  "number": "74",
+  "title": "Assault or use of criminal force to woman with intent to outrage her modesty",
+  "spans": [
+   [
+    40,
+    1310,
+    1716
+   ]
+  ]
+ },
+ {
+  "number": "75",
+  "title": "Sexual harassment",
+  "spans": [
+   [
+    40,
+    1717,
+    2552
+   ]
+  ]
+ },
+ {
+  "number": "76",
+  "title": "Assault or use of criminal force to woman with intent to disrobe",
+  "spans": [
+   [
+    40,
+    2553,
+    2941
+   ]
+  ]
+ },
+ {
+  "number": "77",
+  "title": "Voyeurism",
+  "spans": [
+   [
+    40,
+    2942,
+    3856
+   ],
+   [
+    41,
+    0,
+    450
+   ]
+  ]
+ },
+ {
+  "number": "78",
+  "title": "Stalking",
+  "spans": [
+   [
+    41,
+    451,
+    1724
+   ]
+  ]
+ },
+ {
+  "number": "79",
+  "title": "Word, gesture or act intended to insult modesty of a woman",
+  "spans": [
+   [
+    41,
+    1725,
+    2191
+   ]
+  ]
+ },
+ {
+  "number": "80",
+  "title": "Dowry death",
+  "spans": [
+   [
+    41,
+    2264,
+    3065
+   ]
+  ]
+ },
+ {
+  "number": "81",
+  "title": "Cohabitation caused by man deceitfully inducing belief of lawful marriage",
+  "spans": [
+   [
+    41,
+    3066,
+    3472
+   ]
+  ]
+ },
+ {
+  "number": "82",
+  "title": "Marrying again during lifetime of husband or wife",
+  "spans": [
+   [
+    41,
+    3473,
+    3836
+   ],
+   [
+    42,
+    0,
+    1018
+   ]
+  ]
+ },
+ {
+  "number": "83",
+  "title": "Marriage ceremony fraudulently gone through without lawful marriage",
+  "spans": [
+   [
+    42,
+    1019,
+    1377
+   ]
+  ]
+ },
+ {
+  "number": "84",
+  "title": "Enticing or taking away or detaining with criminal intent a married woman",
+  "spans": [
+   [
+    42,
+    1378,
+    1834
+   ]
+  ]
+ },
+ {
+  "number": "85",
+  "title": "Husband or relative of husband of a woman subjecting her to cruelty",
+  "spans": [
+   [
+    42,
+    1835,
+    2125
+   ]
+  ]
+ },
+ {
+  "number": "86",
+  "title": "Cruelty defined",
+  "spans": [
+   [
+    42,
+    2126,
+    2697
+   ]
+  ]
+ },
+ {
+  "number": "87",
+  "title": "Kidnapping, abducting or inducing woman to compel her marriage, etc",
+  "spans": [
+   [
+    42,
+    2698,
+    3581
+   ]
+  ]
+ },
+ {
+  "number": "88",
+  "title": "Causing miscarriage",
+  "spans": [
+   [
+    42,
+    3650,
+    4236
+   ]
+  ]
+ },
+ {
+  "number": "89",
+  "title": "Causing miscarriage without woman’s consent",
+  "spans": [
+   [
+    42,
+    4237,
+    4423
+   ],
+   [
+    43,
+    0,
+    155
+   ]
+  ]
+ },
+ {
+  "number": "90",
+  "title": "Death caused by act done with intent to cause miscarriage",
+  "spans": [
+   [
+    43,
+    156,
+    805
+   ]
+  ]
+ },
+ {
+  "number": "91",
+  "title": "Act done with intent to prevent child being born alive or to cause to die after birth",
+  "spans": [
+   [
+    43,
+    806,
+    1383
+   ]
+  ]
+ },
+ {
+  "number": "92",
+  "title": "Causing death of quick unborn child by act amounting to culpable homicide",
+  "spans": [
+   [
+    43,
+    1384,
+    2185
+   ]
+  ]
+ },
+ {
+  "number": "93",
+  "title": "Exposure and abandonment of child under twelve years of age, by parent or person having care of it",
+  "spans": [
+   [
+    43,
+    2253,
+    2883
+   ]
+  ]
+ },
+ {
+  "number": "94",
+  "title": "Concealment of birth by secret disposal of dead body",
+  "spans": [
+   [
+    43,
+    2884,
+    3286
+   ]
+  ]
+ },
+ {
+  "number": "95",
+  "title": "Hiring, employing or engaging a child to commit an offence",
+  "spans": [
+   [
+    43,
+    3287,
+    3877
+   ]
+  ]
+ },
+ {
+  "number": "96",
+  "title": "Procuration of child",
+  "spans": [
+   [
+    43,
+    3878,
+    4083
+   ],
+   [
+    44,
+    0,
+    167
+   ]
+  ]
+ },
+ {
+  "number": "97",
+  "title": "Kidnapping or abducting child under ten years of age with intent to steal from its person",
+  "spans": [
+   [
+    44,
+    168,
+    560
+   ]
+  ]
+ },
+ {
+  "number": "98",
+  "title": "Selling child for purposes of prostitution, etc",
+  "spans": [
+   [
+    44,
+    561,
+    1871
+   ]
+  ]
+ },
+ {
+  "number": "99",
+  "title": "Buying child for purposes of prostitution, etc",
+  "spans": [
+   [
+    44,
+    1872,
+    2870
+   ]
+  ]
+ },
+ {
+  "number": "100",
+  "title": "Culpable homicide",
+  "spans": [
+   [
+    44,
+    3069,
+    4175
+   ],
+   [
+    45,
+    0,
+    860
+   ]
+  ]
+ },
+ {
+  "number": "101",
+  "title": "Murder",
+  "spans": [
+   [
+    45,
+    861,
+    3829
+   ],
+   [
+    46,
+    0,
+    3910
+   ]
+  ]
+ },
+ {
+  "number": "102",
+  "title": "Culpable homicide by causing death of person other than person whose death was intended",
+  "spans": [
+   [
+    46,
+    3911,
+    4094
+   ],
+   [
+    47,
+    0,
+    335
+   ]
+  ]
+ },
+ {
+  "number": "103",
+  "title": "Punishment for murder",
+  "spans": [
+   [
+    47,
+    336,
+    799
+   ]
+  ]
+ },
+ {
+  "number": "104",
+  "title": "Punishment for murder by life-convict",
+  "spans": [
+   [
+    47,
+    800,
+    1042
+   ]
+  ]
+ },
+ {
+  "number": "105",
+  "title": "Punishment for culpable homicide not amounting to murder",
+  "spans": [
+   [
+    47,
+    1043,
+    1793
+   ]
+  ]
+ },
+ {
+  "number": "106",
+  "title": "Causing death by negligence",
+  "spans": [
+   [
+    47,
+    1794,
+    2996
+   ]
+  ]
+ },
+ {
+  "number": "107",
+  "title": "Abetment of suicide of child or person of unsound mind",
+  "spans": [
+   [
+    47,
+    2997,
+    3370
+   ]
+  ]
+ },
+ {
+  "number": "108",
+  "title": "Abetment of suicide",
+  "spans": [
+   [
+    47,
+    3371,
+    3611
+   ]
+  ]
+ },
+ {
+  "number": "109",
+  "title": "Attempt to murder",
+  "spans": [
+   [
+    47,
+    3612,
+    4093
+   ],
+   [
+    48,
+    0,
+    1295
+   ]
+  ]
+ },
+ {
+  "number": "110",
+  "title": "Attempt to commit culpable homicide",
+  "spans": [
+   [
+    48,
+    1296,
+    2138
+   ]
+  ]
+ },
+ {
+  "number": "111",
+  "title": "Organised crime",
+  "spans": [
+   [
+    48,
+    2139,
+    4043
+   ],
+   [
+    49,
+    0,
+    2402
+   ]
+  ]
+ },
+ {
+  "number": "112",
+  "title": "Petty organised crime",
+  "spans": [
+   [
+    49,
+    2403,
+    3198
+   ]
+  ]
+ },
+ {
+  "number": "113",
+  "title": "Terrorist act",
+  "spans": [
+   [
+    49,
+    3199,
+    4159
+   ],
+   [
+    50,
+    0,
+    3906
+   ]
+  ]
+ },
+ {
+  "number": "114",
+  "title": "Hurt",
+  "spans": [
+   [
+    51,
+    60,
+    160
+   ]
+  ]
+ },
+ {
+  "number": "115",
+  "title": "Voluntarily causing hurt",
+  "spans": [
+   [
+    51,
+    161,
+    710
+   ]
+  ]
+ },
+ {
+  "number": "116",
+  "title": "Grievous hurt",
+  "spans": [
+   [
+    51,
+    711,
+    1377
+   ]
+  ]
+ },
+ {
+  "number": "117",
+  "title": "Voluntarily causing grievous hurt",
+  "spans": [
+   [
+    51,
+    1378,
+    3472
+   ]
+  ]
+ },
+ {
+  "number": "118",
+  "title": "Voluntarily causing hurt or grievous hurt by dangerous weapons or means",
+  "spans": [
+   [
+    51,
+    3473,
+    3778
+   ],
+   [
+    52,
+    0,
+    854
+   ]
+  ]
+ },
+ {
+  "number": "119",
+  "title": "Voluntarily causing hurt or grievous hurt to extort property, or to constrain to an illegal act",
+  "spans": [
+   [
+    52,
+    855,
+    1678
+   ]
+  ]
+ },
+ {
+  "number": "120",
+  "title": "Voluntarily causing hurt or grievous hurt to extort confession, or to compel restoration of property",
+  "spans": [
+   [
+    52,
+    1679,
+    3196
+   ]
+  ]
+ },
+ {
+  "number": "121",
+  "title": "Voluntarily causing hurt or grievous hurt to deter public servant from his duty",
+  "spans": [
+   [
+    52,
+    3197,
+    4374
+   ]
+  ]
+ },
+ {
+  "number": "122",
+  "title": "Voluntarily causing hurt or grievous hurt on provocation",
+  "spans": [
+   [
+    53,
+    0,
+    914
+   ]
+  ]
+ },
+ {
+  "number": "123",
+  "title": "Causing hurt by means of poison, etc., with intent to commit an offence",
+  "spans": [
+   [
+    53,
+    915,
+    1442
+   ]
+  ]
+ },
+ {
+  "number": "124",
+  "title": "Voluntarily causing grievous hurt by use of acid, etc",
+  "spans": [
+   [
+    53,
+    1443,
+    3209
+   ]
+  ]
+ },
+ {
+  "number": "125",
+  "title": "Act endangering life or personal safety of others",
+  "spans": [
+   [
+    53,
+    3210,
+    3996
+   ]
+  ]
+ },
+ {
+  "number": "126",
+  "title": "Wrongful restraint",
+  "spans": [
+   [
+    54,
+    76,
+    959
+   ]
+  ]
+ },
+ {
+  "number": "127",
+  "title": "Wrongful confinement",
+  "spans": [
+   [
+    54,
+    960,
+    4173
+   ],
+   [
+    55,
+    0,
+    274
+   ]
+  ]
+ },
+ {
+  "number": "128",
+  "title": "Force",
+  "spans": [
+   [
+    55,
+    344,
+    1303
+   ]
+  ]
+ },
+ {
+  "number": "129",
+  "title": "Criminal force",
+  "spans": [
+   [
+    55,
+    1304,
+    4223
+   ],
+   [
+    56,
+    0,
+    654
+   ]
+  ]
+ },
+ {
+  "number": "130",
+  "title": "Assault",
+  "spans": [
+   [
+    56,
+    655,
+    1912
+   ]
+  ]
+ },
+ {
+  "number": "131",
+  "title": "Punishment for assault or criminal force otherwise than on grave provocation",
+  "spans": [
+   [
+    56,
+    1913,
+    2936
+   ]
+  ]
+ },
+ {
+  "number": "132",
+  "title": "Assault or criminal force to deter public servant from discharge of his duty",
+  "spans": [
+   [
+    56,
+    2937,
+    3512
+   ]
+  ]
+ },
+ {
+  "number": "133",
+  "title": "Assault or criminal force with intent to dishonour person, otherwise than on grave provocation",
+  "spans": [
+   [
+    56,
+    3513,
+    3912
+   ]
+  ]
+ },
+ {
+  "number": "134",
+  "title": "Assault or criminal force in attempt to commit theft of property carried by a person",
+  "spans": [
+   [
+    57,
+    0,
+    370
+   ]
+  ]
+ },
+ {
+  "number": "135",
+  "title": "Assault or criminal force in attempt to wrongfully confine a person",
+  "spans": [
+   [
+    57,
+    371,
+    719
+   ]
+  ]
+ },
+ {
+  "number": "136",
+  "title": "Assault or criminal force on grave provocation",
+  "spans": [
+   [
+    57,
+    720,
+    1116
+   ]
+  ]
+ },
+ {
+  "number": "137",
+  "title": "Kidnapping",
+  "spans": [
+   [
+    57,
+    1198,
+    2497
+   ]
+  ]
+ },
+ {
+  "number": "138",
+  "title": "Abduction",
+  "spans": [
+   [
+    57,
+    2498,
+    2642
+   ]
+  ]
+ },
+ {
+  "number": "139",
+  "title": "Kidnapping or maiming a child for purposes of begging",
+  "spans": [
+   [
+    57,
+    2643,
+    3751
+   ],
+   [
+    58,
+    0,
+    564
+   ]
+  ]
+ },
+ {
+  "number": "140",
+  "title": "Kidnapping or abducting in order to murder or for ransom, etc",
+  "spans": [
+   [
+    58,
+    565,
+    2578
+   ]
+  ]
+ },
+ {
+  "number": "141",
+  "title": "Importation of girl or boy from foreign country",
+  "spans": [
+   [
+    58,
+    2579,
+    3034
+   ]
+  ]
+ },
+ {
+  "number": "142",
+  "title": "Wrongfully concealing or keeping in confinement, kidnapped or abducted person",
+  "spans": [
+   [
+    58,
+    3035,
+    3465
+   ]
+  ]
+ },
+ {
+  "number": "143",
+  "title": "Trafficking of person",
+  "spans": [
+   [
+    58,
+    3466,
+    3824
+   ],
+   [
+    59,
+    0,
+    2173
+   ]
+  ]
+ },
+ {
+  "number": "144",
+  "title": "Exploitation of a trafficked person",
+  "spans": [
+   [
+    59,
+    2174,
+    2846
+   ]
+  ]
+ },
+ {
+  "number": "145",
+  "title": "Habitual dealing in slaves",
+  "spans": [
+   [
+    59,
+    2847,
+    3130
+   ]
+  ]
+ },
+ {
+  "number": "146",
+  "title": "Unlawful compulsory labour",
+  "spans": [
+   [
+    59,
+    3131,
+    3375
+   ]
+  ]
+ },
+ {
+  "number": "147",
+  "title": "Waging, or attempting to wage war, or abetting waging of war, against Government of India",
+  "spans": [
+   [
+    59,
+    3504,
+    3805
+   ],
+   [
+    60,
+    0,
+    174
+   ]
+  ]
+ },
+ {
+  "number": "148",
+  "title": "Conspiracy to commit offences punishable by section 147",
+  "spans": [
+   [
+    60,
+    175,
+    790
+   ]
+  ]
+ },
+ {
+  "number": "149",
+  "title": "Collecting arms, etc., with intention of waging war against Government of India",
+  "spans": [
+   [
+    60,
+    791,
+    1208
+   ]
+  ]
+ },
+ {
+  "number": "150",
+  "title": "Concealing with intent to facilitate design to wage war",
+  "spans": [
+   [
+    60,
+    1209,
+    1672
+   ]
+  ]
+ },
+ {
+  "number": "151",
+  "title": "Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power",
+  "spans": [
+   [
+    60,
+    1673,
+    2328
+   ]
+  ]
+ },
+ {
+  "number": "152",
+  "title": "Act endangering sovereignty, unity and integrity of India",
+  "spans": [
+   [
+    60,
+    2329,
+    3255
+   ]
+  ]
+ },
+ {
+  "number": "153",
+  "title": "Waging war against Government of any foreign State at peace with Government of India",
+  "spans": [
+   [
+    60,
+    3256,
+    3716
+   ]
+  ]
+ },
+ {
+  "number": "154",
+  "title": "Committing depredation on territories of foreign State at peace with Government of India",
+  "spans": [
+   [
+    60,
+    3717,
+    4230
+   ]
+  ]
+ },
+ {
+  "number": "155",
+  "title": "Receiving property taken by war or depredation mentioned in sections 153 and 154",
+  "spans": [
+   [
+    61,
+    0,
+    415
+   ]
+  ]
+ },
+ {
+  "number": "156",
+  "title": "Public servant voluntarily allowing prisoner of State or war to escape",
+  "spans": [
+   [
+    61,
+    416,
+    847
+   ]
+  ]
+ },
+ {
+  "number": "157",
+  "title": "Public servant negligently suffering such prisoner to escape",
+  "spans": [
+   [
+    61,
+    848,
+    1246
+   ]
+  ]
+ },
+ {
+  "number": "158",
+  "title": "Aiding escape of, rescuing or harbouring such prisoner",
+  "spans": [
+   [
+    61,
+    1247,
+    2047
+   ]
+  ]
+ },
+ {
+  "number": "159",
+  "title": "Abetting mutiny, or attempting to seduce a soldier, sailor or airman from his duty",
+  "spans": [
+   [
+    61,
+    2183,
+    2679
+   ]
+  ]
+ },
+ {
+  "number": "160",
+  "title": "Abetment of mutiny, if mutiny is committed in consequence thereof",
+  "spans": [
+   [
+    61,
+    2680,
+    3126
+   ]
+  ]
+ },
+ {
+  "number": "161",
+  "title": "Abetment of assault by soldier, sailor or airman on his superior officer, when in execution of his office",
+  "spans": [
+   [
+    61,
+    3127,
+    3566
+   ]
+  ]
+ },
+ {
+  "number": "162",
+  "title": "Abetment of such assault, if assault committed",
+  "spans": [
+   [
+    61,
+    3567,
+    4009
+   ]
+  ]
+ },
+ {
+  "number": "163",
+  "title": "Abetment of desertion of soldier, sailor or airman",
+  "spans": [
+   [
+    61,
+    4010,
+    4328
+   ]
+  ]
+ },
+ {
+  "number": "164",
+  "title": "Harbouring deserter",
+  "spans": [
+   [
+    62,
+    0,
+    519
+   ]
+  ]
+ },
+ {
+  "number": "165",
+  "title": "Deserter concealed on board merchant vessel through negligence of master",
+  "spans": [
+   [
+    62,
+    520,
+    1035
+   ]
+  ]
+ },
+ {
+  "number": "166",
+  "title": "Abetment of act of insubordination by soldier, sailor or airman",
+  "spans": [
+   [
+    62,
+    1036,
+    1477
+   ]
+  ]
+ },
+ {
+  "number": "167",
+  "title": "Persons subject to certain Acts",
+  "spans": [
+   [
+    62,
+    1478,
+    1749
+   ]
+  ]
+ },
+ {
+  "number": "168",
+  "title": "Wearing garb or carrying token used by soldier, sailor or airman",
+  "spans": [
+   [
+    62,
+    1750,
+    2299
+   ]
+  ]
+ },
+ {
+  "number": "169",
+  "title": "Candidate, electoral right defined",
+  "spans": [
+   [
+    62,
+    2424,
+    2777
+   ]
+  ]
+ },
+ {
+  "number": "170",
+  "title": "Bribery",
+  "spans": [
+   [
+    62,
+    2778,
+    3851
+   ]
+  ]
+ },
+ {
+  "number": "171",
+  "title": "Undue influence at elections",
+  "spans": [
+   [
+    63,
+    0,
+    1018
+   ]
+  ]
+ },
+ {
+  "number": "172",
+  "title": "Personation at elections",
+  "spans": [
+   [
+    63,
+    1019,
+    1660
+   ]
+  ]
+ },
+ {
+  "number": "173",
+  "title": "Punishment for bribery",
+  "spans": [
+   [
+    63,
+    1661,
+    2063
+   ]
+  ]
+ },
+ {
+  "number": "174",
+  "title": "Punishment for undue influence or personation at an election",
+  "spans": [
+   [
+    63,
+    2064,
+    2337
+   ]
+  ]
+ },
+ {
+  "number": "175",
+  "title": "False statement in connection with an election",
+  "spans": [
+   [
+    63,
+    2338,
+    2712
+   ]
+  ]
+ },
+ {
+  "number": "176",
+  "title": "Illegal payments in connection with an election",
+  "spans": [
+   [
+    63,
+    2713,
+    3477
+   ]
+  ]
+ },
+ {
+  "number": "177",
+  "title": "Failure to keep election accounts",
+  "spans": [
+   [
+    63,
+    3478,
+    3792
+   ]
+  ]
+ },
+ {
+  "number": "178",
+  "title": "Counterfeiting coin, Government stamps, currency-notes or bank-notes",
+  "spans": [
+   [
+    64,
+    143,
+    1870
+   ]
+  ]
+ },
+ {
+  "number": "179",
+  "title": "Using as genuine, forged or counterfeit coin, Government stamp, currency-notes or bank- notes",
+  "spans": [
+   [
+    64,
+    1871,
+    2419
+   ]
+  ]
+ },
+ {
+  "number": "180",
+  "title": "Possession of forged or counterfeit coin, Government stamp, currency-notes or bank- notes",
+  "spans": [
+   [
+    64,
+    2420,
+    3103
+   ]
+  ]
+ },
+ {
+  "number": "181",
+  "title": "Making or possessing instruments or materials for forging or counterfeiting coin, Government stamp, currency-notes or bank-notes",
+  "spans": [
+   [
+    64,
+    3104,
+    3820
+   ]
+  ]
+ },
+ {
+  "number": "182",
+  "title": "Making or using documents resembling currency-notes or bank-notes",
+  "spans": [
+   [
+    64,
+    3821,
+    4103
+   ],
+   [
+    65,
+    0,
+    772
+   ]
+  ]
+ },
+ {
+  "number": "183",
+  "title": "Effacing writing from substance bearing Government stamp, or removing from document a stamp used for it, with intent to cause loss to Government",
+  "spans": [
+   [
+    65,
+    773,
+    1465
+   ]
+  ]
+ },
+ {
+  "number": "184",
+  "title": "Using Government stamp known to have been before used",
+  "spans": [
+   [
+    65,
+    1466,
+    1846
+   ]
+  ]
+ },
+ {
+  "number": "185",
+  "title": "Erasure of mark denoting that stamp has been used",
+  "spans": [
+   [
+    65,
+    1847,
+    2478
+   ]
+  ]
+ },
+ {
+  "number": "186",
+  "title": "Prohibition of fictitious stamps",
+  "spans": [
+   [
+    65,
+    2479,
+    3890
+   ]
+  ]
+ },
+ {
+  "number": "187",
+  "title": "Person employed in mint causing coin to be of different weight or composition from that fixed by law",
+  "spans": [
+   [
+    65,
+    3891,
+    4193
+   ],
+   [
+    66,
+    0,
+    214
+   ]
+  ]
+ },
+ {
+  "number": "188",
+  "title": "Unlawfully taking coining instrument from mint",
+  "spans": [
+   [
+    66,
+    215,
+    528
+   ]
+  ]
+ },
+ {
+  "number": "189",
+  "title": "Unlawful assembly",
+  "spans": [
+   [
+    66,
+    658,
+    3780
+   ],
+   [
+    67,
+    0,
+    1063
+   ]
+  ]
+ },
+ {
+  "number": "190",
+  "title": "Every member of unlawful assembly guilty of offence committed in prosecution of common object",
+  "spans": [
+   [
+    67,
+    1064,
+    1518
+   ]
+  ]
+ },
+ {
+  "number": "191",
+  "title": "Rioting",
+  "spans": [
+   [
+    67,
+    1519,
+    2193
+   ]
+  ]
+ },
+ {
+  "number": "192",
+  "title": "Wantonly giving provocation with intent to cause riot-if rioting be committed; if not committed",
+  "spans": [
+   [
+    67,
+    2194,
+    2872
+   ]
+  ]
+ },
+ {
+  "number": "193",
+  "title": "Liability of owner, occupier, etc., of land on which an unlawful assembly or riot takes place",
+  "spans": [
+   [
+    67,
+    2873,
+    4535
+   ],
+   [
+    68,
+    0,
+    704
+   ]
+  ]
+ },
+ {
+  "number": "194",
+  "title": "Affray",
+  "spans": [
+   [
+    68,
+    705,
+    1045
+   ]
+  ]
+ },
+ {
+  "number": "195",
+  "title": "Assaulting or obstructing public servant when suppressing riot, etc",
+  "spans": [
+   [
+    68,
+    1046,
+    1954
+   ]
+  ]
+ },
+ {
+  "number": "196",
+  "title": "Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony",
+  "spans": [
+   [
+    68,
+    1955,
+    4073
+   ]
+  ]
+ },
+ {
+  "number": "197",
+  "title": "Imputations, assertions prejudicial to national integration",
+  "spans": [
+   [
+    68,
+    4074,
+    4619
+   ],
+   [
+    69,
+    0,
+    1208
+   ]
+  ]
+ },
+ {
+  "number": "198",
+  "title": "Public servant disobeying law, with intent to cause injury to any person",
+  "spans": [
+   [
+    69,
+    1342,
+    2156
+   ]
+  ]
+ },
+ {
+  "number": "199",
+  "title": "Public servant disobeying direction under law",
+  "spans": [
+   [
+    69,
+    2157,
+    3173
+   ]
+  ]
+ },
+ {
+  "number": "200",
+  "title": "Punishment for non-treatment of victim",
+  "spans": [
+   [
+    69,
+    3174,
+    3572
+   ]
+  ]
+ },
+ {
+  "number": "201",
+  "title": "Public servant framing an incorrect document with intent to cause injury",
+  "spans": [
+   [
+    69,
+    3573,
+    4160
+   ]
+  ]
+ },
+ {
+  "number": "202",
+  "title": "Public servant unlawfully engaging in trade",
+  "spans": [
+   [
+    70,
+    0,
+    317
+   ]
+  ]
+ },
+ {
+  "number": "203",
+  "title": "Public servant unlawfully buying or bidding for property",
+  "spans": [
+   [
+    70,
+    318,
+    807
+   ]
+  ]
+ },
+ {
+  "number": "204",
+  "title": "Personating a public servant",
+  "spans": [
+   [
+    70,
+    808,
+    1271
+   ]
+  ]
+ },
+ {
+  "number": "205",
+  "title": "Wearing garb or carrying token used by public servant with fraudulent intent",
+  "spans": [
+   [
+    70,
+    1272,
+    1852
+   ]
+  ]
+ },
+ {
+  "number": "206",
+  "title": "Absconding to avoid service of summons or other proceeding",
+  "spans": [
+   [
+    70,
+    1997,
+    2749
+   ]
+  ]
+ },
+ {
+  "number": "207",
+  "title": "Preventing service of summons or other proceeding, or preventing publication thereof",
+  "spans": [
+   [
+    70,
+    2750,
+    3964
+   ]
+  ]
+ },
+ {
+  "number": "208",
+  "title": "Non-attendance in obedience to an order from public servant",
+  "spans": [
+   [
+    70,
+    3965,
+    4445
+   ],
+   [
+    71,
+    0,
+    919
+   ]
+  ]
+ },
+ {
+  "number": "209",
+  "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "spans": [
+   [
+    71,
+    920,
+    1599
+   ]
+  ]
+ },
+ {
+  "number": "210",
+  "title": "Omission to produce document or electronic record to public servant by person legally bound to produce it",
+  "spans": [
+   [
+    71,
+    1600,
+    2539
+   ]
+  ]
+ },
+ {
+  "number": "211",
+  "title": "Omission to give notice or information to public servant by person legally bound to give it",
+  "spans": [
+   [
+    71,
+    2540,
+    3751
+   ]
+  ]
+ },
+ {
+  "number": "212",
+  "title": "Furnishing false information",
+  "spans": [
+   [
+    71,
+    3752,
+    3990
+   ],
+   [
+    72,
+    0,
+    2037
+   ]
+  ]
+ },
+ {
+  "number": "213",
+  "title": "Refusing oath or affirmation when duly required by public servant to make it",
+  "spans": [
+   [
+    72,
+    2038,
+    2470
+   ]
+  ]
+ },
+ {
+  "number": "214",
+  "title": "Refusing to answer public servant authorised to question",
+  "spans": [
+   [
+    72,
+    2471,
+    2931
+   ]
+  ]
+ },
+ {
+  "number": "215",
+  "title": "Refusing to sign statement",
+  "spans": [
+   [
+    72,
+    2932,
+    3299
+   ]
+  ]
+ },
+ {
+  "number": "216",
+  "title": "False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation",
+  "spans": [
+   [
+    72,
+    3300,
+    3941
+   ]
+  ]
+ },
+ {
+  "number": "217",
+  "title": "False information, with intent to cause public servant to use his lawful power to injury of another person",
+  "spans": [
+   [
+    72,
+    3942,
+    4434
+   ],
+   [
+    73,
+    0,
+    1438
+   ]
+  ]
+ },
+ {
+  "number": "218",
+  "title": "Resistance to taking of property by lawful authority of a public servant",
+  "spans": [
+   [
+    73,
+    1439,
+    1865
+   ]
+  ]
+ },
+ {
+  "number": "219",
+  "title": "Obstructing sale of property offered for sale by authority of public servant",
+  "spans": [
+   [
+    73,
+    1866,
+    2247
+   ]
+  ]
+ },
+ {
+  "number": "220",
+  "title": "Illegal purchase or bid for property offered for sale by authority of public servant",
+  "spans": [
+   [
+    73,
+    2248,
+    2890
+   ]
+  ]
+ },
+ {
+  "number": "221",
+  "title": "Obstructing public servant in discharge of public functions",
+  "spans": [
+   [
+    73,
+    2891,
+    3239
+   ]
+  ]
+ },
+ {
+  "number": "222",
+  "title": "Omission to assist public servant when bound by law to give assistance",
+  "spans": [
+   [
+    73,
+    3240,
+    4219
+   ]
+  ]
+ },
+ {
+  "number": "223",
+  "title": "Disobedience to order duly promulgated by public servant",
+  "spans": [
+   [
+    74,
+    0,
+    1651
+   ]
+  ]
+ },
+ {
+  "number": "224",
+  "title": "Threat of injury to public servant",
+  "spans": [
+   [
+    74,
+    1652,
+    2138
+   ]
+  ]
+ },
+ {
+  "number": "225",
+  "title": "Threat of injury to induce person to refrain from applying for protection to public servant",
+  "spans": [
+   [
+    74,
+    2139,
+    2662
+   ]
+  ]
+ },
+ {
+  "number": "226",
+  "title": "Attempt to commit suicide to compel or restrain exercise of lawful power",
+  "spans": [
+   [
+    74,
+    2663,
+    3011
+   ]
+  ]
+ },
+ {
+  "number": "227",
+  "title": "Giving false evidence",
+  "spans": [
+   [
+    74,
+    3147,
+    3958
+   ],
+   [
+    75,
+    0,
+    1354
+   ]
+  ]
+ },
+ {
+  "number": "228",
+  "title": "Fabricating false evidence",
+  "spans": [
+   [
+    75,
+    1355,
+    2833
+   ]
+  ]
+ },
+ {
+  "number": "229",
+  "title": "Punishment for false evidence",
+  "spans": [
+   [
+    75,
+    2834,
+    4117
+   ],
+   [
+    76,
+    0,
+    524
+   ]
+  ]
+ },
+ {
+  "number": "230",
+  "title": "Giving or fabricating false evidence with intent to procure conviction of capital offence",
+  "spans": [
+   [
+    76,
+    525,
+    1302
+   ]
+  ]
+ },
+ {
+  "number": "231",
+  "title": "Giving or fabricating false evidence with intent to procure conviction of offence punishable with imprisonment for life or imprisonment",
+  "spans": [
+   [
+    76,
+    1303,
+    2265
+   ]
+  ]
+ },
+ {
+  "number": "232",
+  "title": "Threatening any person to give false evidence",
+  "spans": [
+   [
+    76,
+    2266,
+    3013
+   ]
+  ]
+ },
+ {
+  "number": "233",
+  "title": "Using evidence known to be false",
+  "spans": [
+   [
+    76,
+    3014,
+    3261
+   ]
+  ]
+ },
+ {
+  "number": "234",
+  "title": "Issuing or signing false certificate",
+  "spans": [
+   [
+    76,
+    3262,
+    3613
+   ]
+  ]
+ },
+ {
+  "number": "235",
+  "title": "Using as true a certificate known to be false",
+  "spans": [
+   [
+    76,
+    3614,
+    3875
+   ]
+  ]
+ },
+ {
+  "number": "236",
+  "title": "False statement made in declaration which is by law receivable as evidence",
+  "spans": [
+   [
+    76,
+    3876,
+    4074
+   ],
+   [
+    77,
+    0,
+    343
+   ]
+  ]
+ },
+ {
+  "number": "237",
+  "title": "Using as true such declaration knowing it to be false",
+  "spans": [
+   [
+    77,
+    344,
+    764
+   ]
+  ]
+ },
+ {
+  "number": "238",
+  "title": "Causing disappearance of evidence of offence, or giving false information to screen offender",
+  "spans": [
+   [
+    77,
+    765,
+    2290
+   ]
+  ]
+ },
+ {
+  "number": "239",
+  "title": "Intentional omission to give information of offence by person bound to inform",
+  "spans": [
+   [
+    77,
+    2291,
+    2732
+   ]
+  ]
+ },
+ {
+  "number": "240",
+  "title": "Giving false information respecting an offence committed",
+  "spans": [
+   [
+    77,
+    2733,
+    3569
+   ]
+  ]
+ },
+ {
+  "number": "241",
+  "title": "Destruction of document or electronic record to prevent its production as evidence",
+  "spans": [
+   [
+    77,
+    3570,
+    4359
+   ]
+  ]
+ },
+ {
+  "number": "242",
+  "title": "False personation for purpose of act or proceeding in suit or prosecution",
+  "spans": [
+   [
+    78,
+    0,
+    459
+   ]
+  ]
+ },
+ {
+  "number": "243",
+  "title": "Fraudulent removal or concealment of property to prevent its seizure as forfeited or in execution",
+  "spans": [
+   [
+    78,
+    460,
+    1258
+   ]
+  ]
+ },
+ {
+  "number": "244",
+  "title": "Fraudulent claim to property to prevent its seizure as forfeited or in execution",
+  "spans": [
+   [
+    78,
+    1259,
+    2132
+   ]
+  ]
+ },
+ {
+  "number": "245",
+  "title": "Fraudulently suffering decree for sum not due",
+  "spans": [
+   [
+    78,
+    2133,
+    3228
+   ]
+  ]
+ },
+ {
+  "number": "246",
+  "title": "Dishonestly making false claim in Court",
+  "spans": [
+   [
+    78,
+    3229,
+    3550
+   ]
+  ]
+ },
+ {
+  "number": "247",
+  "title": "Fraudulently obtaining decree for sum not due",
+  "spans": [
+   [
+    78,
+    3551,
+    4158
+   ]
+  ]
+ },
+ {
+  "number": "248",
+  "title": "False charge of offence made with intent to injure",
+  "spans": [
+   [
+    78,
+    4159,
+    4698
+   ],
+   [
+    79,
+    0,
+    322
+   ]
+  ]
+ },
+ {
+  "number": "249",
+  "title": "Harbouring offender",
+  "spans": [
+   [
+    79,
+    323,
+    2382
+   ]
+  ]
+ },
+ {
+  "number": "250",
+  "title": "Taking gift, etc., to screen an offender from punishment",
+  "spans": [
+   [
+    79,
+    2383,
+    3596
+   ]
+  ]
+ },
+ {
+  "number": "251",
+  "title": "Offering gift or restoration of property in consideration of screening offender",
+  "spans": [
+   [
+    79,
+    3597,
+    4269
+   ],
+   [
+    80,
+    0,
+    701
+   ]
+  ]
+ },
+ {
+  "number": "252",
+  "title": "Taking gift to help to recover stolen property, etc",
+  "spans": [
+   [
+    80,
+    702,
+    1228
+   ]
+  ]
+ },
+ {
+  "number": "253",
+  "title": "Harbouring offender who has escaped from custody or whose apprehension has been ordered",
+  "spans": [
+   [
+    80,
+    1229,
+    3331
+   ]
+  ]
+ },
+ {
+  "number": "254",
+  "title": "Penalty for harbouring robbers or dacoits",
+  "spans": [
+   [
+    80,
+    3332,
+    4097
+   ]
+  ]
+ },
+ {
+  "number": "255",
+  "title": "Public servant disobeying direction of law with intent to save person from punishment or property from forfeiture",
+  "spans": [
+   [
+    80,
+    4098,
+    4400
+   ],
+   [
+    81,
+    0,
+    424
+   ]
+  ]
+ },
+ {
+  "number": "256",
+  "title": "Public servant framing incorrect record or writing with intent to save person from punishment or property from forfeiture",
+  "spans": [
+   [
+    81,
+    425,
+    1277
+   ]
+  ]
+ },
+ {
+  "number": "257",
+  "title": "Public servant in judicial proceeding corruptly making report, etc., contrary to law",
+  "spans": [
+   [
+    81,
+    1278,
+    1698
+   ]
+  ]
+ },
+ {
+  "number": "258",
+  "title": "Commitment for trial or confinement by person having authority who knows that he is acting contrary to law",
+  "spans": [
+   [
+    81,
+    1699,
+    2286
+   ]
+  ]
+ },
+ {
+  "number": "259",
+  "title": "Intentional omission to apprehend on part of public servant bound to apprehend",
+  "spans": [
+   [
+    81,
+    2287,
+    3723
+   ]
+  ]
+ },
+ {
+  "number": "260",
+  "title": "Intentional omission to apprehend on part of public servant bound to apprehend person under sentence or lawfully committed",
+  "spans": [
+   [
+    81,
+    3724,
+    4517
+   ],
+   [
+    82,
+    0,
+    710
+   ]
+  ]
+ },
+ {
+  "number": "261",
+  "title": "Escape from confinement or custody negligently suffered by public servant",
+  "spans": [
+   [
+    82,
+    711,
+    1145
+   ]
+  ]
+ },
+ {
+  "number": "262",
+  "title": "Resistance or obstruction by a person to his lawful apprehension",
+  "spans": [
+   [
+    82,
+    1146,
+    1861
+   ]
+  ]
+ },
+ {
+  "number": "263",
+  "title": "Resistance or obstruction to lawful apprehension of another person",
+  "spans": [
+   [
+    82,
+    1862,
+    3732
+   ]
+  ]
+ },
+ {
+  "number": "264",
+  "title": "Omission to apprehend, or sufferance of escape, on part of public servant, in cases not otherwise provided for",
+  "spans": [
+   [
+    82,
+    3733,
+    4350
+   ],
+   [
+    83,
+    0,
+    137
+   ]
+  ]
+ },
+ {
+  "number": "265",
+  "title": "Resistance or obstruction to lawful apprehension or escape or rescue in cases not otherwise provided for",
+  "spans": [
+   [
+    83,
+    138,
+    813
+   ]
+  ]
+ },
+ {
+  "number": "266",
+  "title": "Violation of condition of remission of punishment",
+  "spans": [
+   [
+    83,
+    814,
+    1262
+   ]
+  ]
+ },
+ {
+  "number": "267",
+  "title": "Intentional insult or interruption to public servant sitting in judicial proceeding",
+  "spans": [
+   [
+    83,
+    1263,
+    1680
+   ]
+  ]
+ },
+ {
+  "number": "268",
+  "title": "Personation of assessor",
+  "spans": [
+   [
+    83,
+    1681,
+    2211
+   ]
+  ]
+ },
+ {
+  "number": "269",
+  "title": "Failure by person released on bail bond or bond to appear in Court",
+  "spans": [
+   [
+    83,
+    2212,
+    2944
+   ]
+  ]
+ },
+ {
+  "number": "270",
+  "title": "Public nuisance",
+  "spans": [
+   [
+    83,
+    3088,
+    3574
+   ]
+  ]
+ },
+ {
+  "number": "271",
+  "title": "Negligent act likely to spread infection of disease dangerous to life",
+  "spans": [
+   [
+    83,
+    3575,
+    3956
+   ]
+  ]
+ },
+ {
+  "number": "272",
+  "title": "Malignant act likely to spread infection of disease dangerous to life",
+  "spans": [
+   [
+    83,
+    3957,
+    4163
+   ],
+   [
+    84,
+    0,
+    158
+   ]
+  ]
+ },
+ {
+  "number": "273",
+  "title": "Disobedience to quarantine rule",
+  "spans": [
+   [
+    84,
+    159,
+    636
+   ]
+  ]
+ },
+ {
+  "number": "274",
+  "title": "Adulteration of food or drink intended for sale",
+  "spans": [
+   [
+    84,
+    637,
+    1088
+   ]
+  ]
+ },
+ {
+  "number": "275",
+  "title": "Sale of noxious food or drink",
+  "spans": [
+   [
+    84,
+    1089,
+    1542
+   ]
+  ]
+ },
+ {
+  "number": "276",
+  "title": "Adulteration of drugs",
+  "spans": [
+   [
+    84,
+    1543,
+    2097
+   ]
+  ]
+ },
+ {
+  "number": "277",
+  "title": "Sale of adulterated drugs",
+  "spans": [
+   [
+    84,
+    2098,
+    2689
+   ]
+  ]
+ },
+ {
+  "number": "278",
+  "title": "Sale of drug as a different drug or preparation",
+  "spans": [
+   [
+    84,
+    2690,
+    3102
+   ]
+  ]
+ },
+ {
+  "number": "279",
+  "title": "Fouling water of public spring or reservoir",
+  "spans": [
+   [
+    84,
+    3103,
+    3486
+   ]
+  ]
+ },
+ {
+  "number": "280",
+  "title": "Making atmosphere noxious to health",
+  "spans": [
+   [
+    84,
+    3487,
+    3804
+   ]
+  ]
+ },
+ {
+  "number": "281",
+  "title": "Rash driving or riding on a public way",
+  "spans": [
+   [
+    84,
+    3805,
+    4200
+   ]
+  ]
+ },
+ {
+  "number": "282",
+  "title": "Rash navigation of vessel",
+  "spans": [
+   [
+    84,
+    4201,
+    4555
+   ]
+  ]
+ },
+ {
+  "number": "283",
+  "title": "Exhibition of false light, mark or buoy",
+  "spans": [
+   [
+    85,
+    0,
+    349
+   ]
+  ]
+ },
+ {
+  "number": "284",
+  "title": "Conveying person by water for hire in unsafe or overloaded vessel",
+  "spans": [
+   [
+    85,
+    350,
+    796
+   ]
+  ]
+ },
+ {
+  "number": "285",
+  "title": "Danger or obstruction in public way or line of navigation",
+  "spans": [
+   [
+    85,
+    797,
+    1146
+   ]
+  ]
+ },
+ {
+  "number": "286",
+  "title": "Negligent conduct with respect to poisonous substance",
+  "spans": [
+   [
+    85,
+    1147,
+    1745
+   ]
+  ]
+ },
+ {
+  "number": "287",
+  "title": "Negligent conduct with respect to fire or combustible matter",
+  "spans": [
+   [
+    85,
+    1746,
+    2373
+   ]
+  ]
+ },
+ {
+  "number": "288",
+  "title": "Negligent conduct with respect to explosive substance",
+  "spans": [
+   [
+    85,
+    2374,
+    2961
+   ]
+  ]
+ },
+ {
+  "number": "289",
+  "title": "Negligent conduct with respect to machinery",
+  "spans": [
+   [
+    85,
+    2962,
+    3535
+   ]
+  ]
+ },
+ {
+  "number": "290",
+  "title": "Negligent conduct with respect to pulling down, repairing or constructing buildings, etc",
+  "spans": [
+   [
+    85,
+    3536,
+    4067
+   ]
+  ]
+ },
+ {
+  "number": "291",
+  "title": "Negligent conduct with respect to animal",
+  "spans": [
+   [
+    85,
+    4068,
+    4510
+   ]
+  ]
+ },
+ {
+  "number": "292",
+  "title": "Punishment for public nuisance in cases not otherwise provided for",
+  "spans": [
+   [
+    86,
+    0,
+    231
+   ]
+  ]
+ },
+ {
+  "number": "293",
+  "title": "Continuance of nuisance after injunction to discontinue",
+  "spans": [
+   [
+    86,
+    232,
+    633
+   ]
+  ]
+ },
+ {
+  "number": "294",
+  "title": "Sale, etc., of obscene books, etc",
+  "spans": [
+   [
+    86,
+    634,
+    3848
+   ]
+  ]
+ },
+ {
+  "number": "295",
+  "title": "Sale, etc., of obscene objects to child",
+  "spans": [
+   [
+    86,
+    3849,
+    4062
+   ],
+   [
+    87,
+    0,
+    381
+   ]
+  ]
+ },
+ {
+  "number": "296",
+  "title": "Obscene acts and songs",
+  "spans": [
+   [
+    87,
+    382,
+    781
+   ]
+  ]
+ },
+ {
+  "number": "297",
+  "title": "Keeping lottery office",
+  "spans": [
+   [
+    87,
+    782,
+    1441
+   ]
+  ]
+ },
+ {
+  "number": "298",
+  "title": "Injuring or defiling place of worship with intent to insult religion of any class",
+  "spans": [
+   [
+    87,
+    1569,
+    2116
+   ]
+  ]
+ },
+ {
+  "number": "299",
+  "title": "Deliberate and malicious acts, intended to outrage religious feelings of any class by insulting its religion or religious beliefs",
+  "spans": [
+   [
+    87,
+    2117,
+    2709
+   ]
+  ]
+ },
+ {
+  "number": "300",
+  "title": "Disturbing religious assembly",
+  "spans": [
+   [
+    87,
+    2710,
+    3014
+   ]
+  ]
+ },
+ {
+  "number": "301",
+  "title": "Trespassing on burial places, etc",
+  "spans": [
+   [
+    87,
+    3015,
+    3764
+   ]
+  ]
+ },
+ {
+  "number": "302",
+  "title": "Uttering words, etc., with deliberate intent to wound religious feelings of any person",
+  "spans": [
+   [
+    87,
+    3765,
+    4243
+   ]
+  ]
+ },
+ {
+  "number": "303",
+  "title": "Theft",
+  "spans": [
+   [
+    88,
+    186,
+    3761
+   ],
+   [
+    89,
+    0,
+    2489
+   ]
+  ]
+ },
+ {
+  "number": "304",
+  "title": "Snatching",
+  "spans": [
+   [
+    89,
+    2490,
+    2879
+   ]
+  ]
+ },
+ {
+  "number": "305",
+  "title": "Theft in a dwelling house, or means of transportation or place of worship, etc",
+  "spans": [
+   [
+    89,
+    2880,
+    3576
+   ]
+  ]
+ },
+ {
+  "number": "306",
+  "title": "Theft by clerk or servant of property in possession of master",
+  "spans": [
+   [
+    89,
+    3577,
+    3781
+   ],
+   [
+    90,
+    0,
+    180
+   ]
+  ]
+ },
+ {
+  "number": "307",
+  "title": "Theft after preparation made for causing death, hurt or restraint in order to committing of theft",
+  "spans": [
+   [
+    90,
+    181,
+    1329
+   ]
+  ]
+ },
+ {
+  "number": "308",
+  "title": "Extortion",
+  "spans": [
+   [
+    90,
+    1392,
+    3899
+   ],
+   [
+    91,
+    0,
+    954
+   ]
+  ]
+ },
+ {
+  "number": "309",
+  "title": "Robbery",
+  "spans": [
+   [
+    91,
+    1020,
+    4089
+   ]
+  ]
+ },
+ {
+  "number": "310",
+  "title": "Dacoity",
+  "spans": [
+   [
+    91,
+    4090,
+    4284
+   ],
+   [
+    92,
+    0,
+    1314
+   ]
+  ]
+ },
+ {
+  "number": "311",
+  "title": "Robbery, or dacoity, with attempt to cause death or grievous hurt",
+  "spans": [
+   [
+    92,
+    1315,
+    1671
+   ]
+  ]
+ },
+ {
+  "number": "312",
+  "title": "Attempt to commit robbery or dacoity when armed with deadly weapon",
+  "spans": [
+   [
+    92,
+    1672,
+    1950
+   ]
+  ]
+ },
+ {
+  "number": "313",
+  "title": "Punishment for belonging to gang of robbers, etc",
+  "spans": [
+   [
+    92,
+    1951,
+    2258
+   ]
+  ]
+ },
+ {
+  "number": "314",
+  "title": "Dishonest misappropriation of property",
+  "spans": [
+   [
+    92,
+    2333,
+    3830
+   ],
+   [
+    93,
+    0,
+    2702
+   ]
+  ]
+ },
+ {
+  "number": "315",
+  "title": "Dishonest misappropriation of property possessed by deceased person at the time of his death",
+  "spans": [
+   [
+    93,
+    2703,
+    3664
+   ]
+  ]
+ },
+ {
+  "number": "316",
+  "title": "Criminal breach of trust",
+  "spans": [
+   [
+    93,
+    3665,
+    4194
+   ],
+   [
+    94,
+    0,
+    4432
+   ],
+   [
+    95,
+    0,
+    128
+   ]
+  ]
+ },
+ {
+  "number": "317",
+  "title": "Stolen property",
+  "spans": [
+   [
+    95,
+    199,
+    2137
+   ]
+  ]
+ },
+ {
+  "number": "318",
+  "title": "Cheating",
+  "spans": [
+   [
+    95,
+    2198,
+    4136
+   ],
+   [
+    96,
+    0,
+    1890
+   ]
+  ]
+ },
+ {
+  "number": "319",
+  "title": "Cheating by personation",
+  "spans": [
+   [
+    96,
+    1891,
+    2708
+   ]
+  ]
+ },
+ {
+  "number": "320",
+  "title": "Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors",
+  "spans": [
+   [
+    96,
+    2787,
+    3446
+   ]
+  ]
+ },
+ {
+  "number": "321",
+  "title": "Dishonestly or fraudulently preventing debt being available for creditors",
+  "spans": [
+   [
+    96,
+    3447,
+    3863
+   ]
+  ]
+ },
+ {
+  "number": "322",
+  "title": "Dishonest or fraudulent execution of deed of transfer containing false statement of consideration",
+  "spans": [
+   [
+    96,
+    3864,
+    4273
+   ],
+   [
+    97,
+    0,
+    210
+   ]
+  ]
+ },
+ {
+  "number": "323",
+  "title": "Dishonest or fraudulent removal or concealment of property",
+  "spans": [
+   [
+    97,
+    211,
+    657
+   ]
+  ]
+ },
+ {
+  "number": "324",
+  "title": "Mischief",
+  "spans": [
+   [
+    97,
+    718,
+    3670
+   ],
+   [
+    98,
+    0,
+    554
+   ]
+  ]
+ },
+ {
+  "number": "325",
+  "title": "Mischief by killing or maiming animal",
+  "spans": [
+   [
+    98,
+    555,
+    819
+   ]
+  ]
+ },
+ {
+  "number": "326",
+  "title": "Mischief by injury, inundation, fire or explosive substance, etc",
+  "spans": [
+   [
+    98,
+    820,
+    3456
+   ]
+  ]
+ },
+ {
+  "number": "327",
+  "title": "Mischief with intent to destroy or make unsafe a rail, aircraft, decked vessel or one of twenty tons burden",
+  "spans": [
+   [
+    98,
+    3457,
+    3976
+   ],
+   [
+    99,
+    0,
+    297
+   ]
+  ]
+ },
+ {
+  "number": "328",
+  "title": "Punishment for intentionally running vessel aground or ashore with intent to commit theft, etc",
+  "spans": [
+   [
+    99,
+    298,
+    786
+   ]
+  ]
+ },
+ {
+  "number": "329",
+  "title": "Criminal trespass and house-trespass",
+  "spans": [
+   [
+    99,
+    851,
+    2101
+   ]
+  ]
+ },
+ {
+  "number": "330",
+  "title": "House-trespass and house-breaking",
+  "spans": [
+   [
+    99,
+    2102,
+    4023
+   ],
+   [
+    100,
+    0,
+    1440
+   ]
+  ]
+ },
+ {
+  "number": "331",
+  "title": "Punishment for house-trespass or house-breaking",
+  "spans": [
+   [
+    100,
+    1441,
+    3931
+   ],
+   [
+    101,
+    0,
+    523
+   ]
+  ]
+ },
+ {
+  "number": "332",
+  "title": "House-trespass in order to commit offence",
+  "spans": [
+   [
+    101,
+    524,
+    1325
+   ]
+  ]
+ },
+ {
+  "number": "333",
+  "title": "House-trespass after preparation for hurt, assault or wrongful restraint",
+  "spans": [
+   [
+    101,
+    1326,
+    1787
+   ]
+  ]
+ },
+ {
+  "number": "334",
+  "title": "Dishonestly breaking open receptacle containing property",
+  "spans": [
+   [
+    101,
+    1788,
+    2525
+   ]
+  ]
+ },
+ {
+  "number": "335",
+  "title": "Making a false document",
+  "spans": [
+   [
+    101,
+    2662,
+    3739
+   ],
+   [
+    102,
+    0,
+    3998
+   ],
+   [
+    103,
+    0,
+    2545
+   ]
+  ]
+ },
+ {
+  "number": "336",
+  "title": "Forgery",
+  "spans": [
+   [
+    103,
+    2546,
+    3702
+   ]
+  ]
+ },
+ {
+  "number": "337",
+  "title": "Forgery of record of Court or of public register, etc",
+  "spans": [
+   [
+    103,
+    3703,
+    4229
+   ],
+   [
+    104,
+    0,
+    448
+   ]
+  ]
+ },
+ {
+  "number": "338",
+  "title": "Forgery of valuable security, will, etc",
+  "spans": [
+   [
+    104,
+    449,
+    1190
+   ]
+  ]
+ },
+ {
+  "number": "339",
+  "title": "Having possession of document described in section 337 or section 338, knowing it to be forged and intending to use it as genuine",
+  "spans": [
+   [
+    104,
+    1191,
+    1990
+   ]
+  ]
+ },
+ {
+  "number": "340",
+  "title": "Forged document or electronic record and using it as genuine",
+  "spans": [
+   [
+    104,
+    1991,
+    2463
+   ]
+  ]
+ },
+ {
+  "number": "341",
+  "title": "Making or possessing counterfeit seal, etc., with intent to commit forgery punishable under section 338",
+  "spans": [
+   [
+    104,
+    2464,
+    4130
+   ]
+  ]
+ },
+ {
+  "number": "342",
+  "title": "Counterfeiting device or mark used for authenticating documents described in section 338, or possessing counterfeit marked material",
+  "spans": [
+   [
+    104,
+    4131,
+    4635
+   ],
+   [
+    105,
+    0,
+    964
+   ]
+  ]
+ },
+ {
+  "number": "343",
+  "title": "Fraudulent cancellation, destruction, etc., of will, authority to adopt, or valuable security",
+  "spans": [
+   [
+    105,
+    965,
+    1608
+   ]
+  ]
+ },
+ {
+  "number": "344",
+  "title": "Falsification of accounts",
+  "spans": [
+   [
+    105,
+    1609,
+    2740
+   ]
+  ]
+ },
+ {
+  "number": "345",
+  "title": "Property mark",
+  "spans": [
+   [
+    105,
+    2804,
+    3622
+   ]
+  ]
+ },
+ {
+  "number": "346",
+  "title": "Tampering with property mark with intent to cause injury",
+  "spans": [
+   [
+    105,
+    3623,
+    3966
+   ]
+  ]
+ },
+ {
+  "number": "347",
+  "title": "Counterfeiting a property mark",
+  "spans": [
+   [
+    105,
+    3967,
+    4413
+   ],
+   [
+    106,
+    0,
+    343
+   ]
+  ]
+ },
+ {
+  "number": "348",
+  "title": "Making or possession of any instrument for counterfeiting a property mark",
+  "spans": [
+   [
+    106,
+    344,
+    813
+   ]
+  ]
+ },
+ {
+  "number": "349",
+  "title": "Selling goods marked with a counterfeit property mark",
+  "spans": [
+   [
+    106,
+    814,
+    1730
+   ]
+  ]
+ },
+ {
+  "number": "350",
+  "title": "Making a false mark upon any receptacle containing goods",
+  "spans": [
+   [
+    106,
+    1731,
+    2643
+   ]
+  ]
+ },
+ {
+  "number": "351",
+  "title": "Criminal intimidation",
+  "spans": [
+   [
+    106,
+    2786,
+    4017
+   ],
+   [
+    107,
+    0,
+    622
+   ]
+  ]
+ },
+ {
+  "number": "352",
+  "title": "Intentional insult with intent to provoke breach of peace",
+  "spans": [
+   [
+    107,
+    623,
+    1041
+   ]
+  ]
+ },
+ {
+  "number": "353",
+  "title": "Statements conducing to public mischief",
+  "spans": [
+   [
+    107,
+    1042,
+    3190
+   ]
+  ]
+ },
+ {
+  "number": "354",
+  "title": "Act caused by inducing person to believe that he will be rendered an object of Divine displeasure",
+  "spans": [
+   [
+    107,
+    3191,
+    4241
+   ],
+   [
+    108,
+    0,
+    255
+   ]
+  ]
+ },
+ {
+  "number": "355",
+  "title": "Misconduct in public by a drunken person",
+  "spans": [
+   [
+    108,
+    256,
+    696
+   ]
+  ]
+ },
+ {
+  "number": "356",
+  "title": "Defamation",
+  "spans": [
+   [
+    108,
+    759,
+    3993
+   ],
+   [
+    109,
+    0,
+    3848
+   ],
+   [
+    110,
+    0,
+    2040
+   ]
+  ]
+ },
+ {
+  "number": "357",
+  "title": "Breach of contract to attend on and supply wants of helpless person",
+  "spans": [
+   [
+    110,
+    2134,
+    2679
+   ]
+  ]
+ },
+ {
+  "number": "358",
+  "title": "Repeal and savings",
+  "spans": [
+   [
+    110,
+    2797,
+    3889
+   ],
+   [
+    111,
+    0,
+    225
+   ]
+  ]
+ }
+]

@@ -1,0 +1,366 @@
+.law-page,
+.law-document,
+.law-mapping {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.law-page {
+  color: #182c35;
+  width: 100%;
+}
+.law-heading {
+  margin-bottom: 28px;
+}
+.law-page h1,
+.law-page h2,
+.law-document h2,
+.law-empty h3 {
+  font-family: Spectral, Georgia, "Nirmala UI", serif;
+  font-weight: 500;
+}
+.law-page h1 {
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 1.15;
+  margin: 0 0 10px;
+  letter-spacing: -0.045em;
+}
+.law-page p,
+.law-document p,
+.law-mapping p {
+  line-height: 1.6;
+}
+.law-heading p {
+  margin: 0;
+  color: #516268;
+}
+.law-shelf,
+.law-document,
+.law-mapping {
+  border: 1px solid #d9ddda;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 10px #142d3410;
+}
+.law-toolbar,
+.law-pagination,
+.law-list-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+}
+.law-toolbar,
+.law-pagination {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.law-toolbar {
+  border-bottom: 1px solid #e3e6e2;
+}
+.law-acts {
+  display: inline-flex;
+  background: #f1f3ef;
+  padding: 4px;
+  border-radius: 9px;
+  gap: 2px;
+}
+.law-acts button,
+.law-tool,
+.law-filter input {
+  font: inherit;
+}
+.law-acts button,
+.law-tool {
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 44px;
+}
+.law-acts button {
+  border: 0;
+  color: #3b5055;
+  background: transparent;
+  padding: 6px 20px;
+}
+.law-acts button[aria-pressed="true"] {
+  color: #fff;
+  background: #154c4a;
+}
+.law-filter {
+  border: 1px solid #a9b5b2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  min-height: 44px;
+  border-radius: 7px;
+  color: #4a5a5e;
+  background: white;
+}
+.law-filter input {
+  border: 0;
+  background: transparent;
+  min-width: 0;
+  color: #182c35;
+  width: 15rem;
+  max-width: 100%;
+  font-size: 0.93rem;
+  padding: 9px 0;
+}
+.law-list-title {
+  color: #214440;
+  background: #f9faf7;
+  gap: 12px;
+}
+.law-list-title h2 {
+  font-size: 1.35rem;
+  line-height: 1.35;
+  margin: 0;
+}
+.law-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.law-list li {
+  border-top: 1px solid #e2e6e2;
+}
+.law-list a {
+  display: grid;
+  grid-template-columns: minmax(6rem, auto) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  color: #203937;
+  text-decoration: none;
+  line-height: 1.55;
+}
+.law-list a:hover,
+.law-list a:focus-visible {
+  background: #f1f6f2;
+}
+.law-list-number,
+.law-section-label {
+  color: #536762;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.law-list svg {
+  color: #536762;
+}
+.law-tool {
+  color: #174946;
+  background: white;
+  border: 1px solid #aebbb8;
+  padding: 7px 14px;
+}
+.law-tool:hover:enabled {
+  background: #eef3ef;
+}
+.law-tool:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.law-pagination {
+  border-top: 1px solid #dce2dc;
+}
+.law-pagination > div {
+  display: flex;
+  gap: 8px;
+}
+.law-meta {
+  font-size: 0.86rem;
+  color: #506166;
+}
+.law-empty,
+.law-loading {
+  padding: 32px 24px;
+  margin: 0;
+}
+.law-empty h3 {
+  font-size: 1.35rem;
+  margin: 8px 0;
+}
+.law-empty p {
+  margin: 0;
+  color: #516268;
+}
+.law-empty svg {
+  color: #46625b;
+}
+.law-notice {
+  margin: 16px;
+  padding: 16px;
+  border-radius: 7px;
+  border: 1px solid #d5b8a0;
+  background: #fff8ee;
+  color: #623921;
+}
+.law-notice p {
+  margin: 0 0 12px;
+}
+.law-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: #25544f;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin-bottom: 8px;
+}
+.law-detail {
+  max-width: 62rem;
+}
+.law-detail h1 {
+  margin-bottom: 24px;
+}
+.law-document {
+  padding: clamp(18px, 4vw, 44px);
+}
+.law-doc-type,
+.law-citation h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.law-doc-type {
+  color: #51635d;
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+.law-doc-head {
+  border-bottom: 1px solid #d6ccb3;
+  padding: 24px 0 20px;
+}
+.law-doc-head h2 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.24;
+  margin: 6px 0 0;
+  letter-spacing: -0.025em;
+}
+.law-original,
+.law-mapping blockquote,
+.law-notes p {
+  white-space: pre-wrap;
+}
+.law-original {
+  font-family: Spectral, Georgia, "Nirmala UI", serif;
+  font-size: 1.1rem;
+  line-height: 1.85;
+  max-width: 72ch;
+  margin: 24px 0 32px;
+}
+.law-citation {
+  border-top: 1px solid #d6ccb3;
+  padding-top: 20px;
+}
+.law-citation h3,
+.law-mapping h3 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 650;
+}
+.law-citation dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 7px 16px;
+  font-size: 0.9rem;
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+.law-citation dt {
+  color: #51635d;
+}
+.law-citation dd {
+  margin: 0;
+}
+.law-citation details {
+  font-size: 0.86rem;
+  color: #425a53;
+}
+.law-citation summary {
+  cursor: pointer;
+  padding: 12px 0;
+  min-height: 44px;
+}
+.law-citation code {
+  white-space: normal;
+}
+.law-notes {
+  background: #f6f7f3;
+  padding: 16px;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+.law-notes p {
+  font-size: 0.92rem;
+  margin: 8px 0 0;
+}
+.law-mapping {
+  padding: 20px 24px;
+  margin-top: 16px;
+}
+.law-mapping p {
+  margin: 5px 0;
+}
+.law-status {
+  font-weight: 600;
+  color: #39534e;
+}
+.law-mapping-entry {
+  border-top: 1px solid #d9ddda;
+  margin-top: 16px;
+  padding-top: 16px;
+}
+.law-mapping blockquote {
+  margin: 10px 0;
+  padding-left: 14px;
+  border-left: 2px solid #a5905a;
+  line-height: 1.65;
+}
+.law-page :focus-visible,
+.law-document :focus-visible,
+.law-mapping :focus-visible {
+  outline: 3px solid #096e78;
+  outline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .law-toolbar,
+  .law-pagination,
+  .law-list-title {
+    padding: 16px;
+  }
+  .law-list a {
+    padding: 16px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 3px 8px;
+  }
+  .law-list-number {
+    grid-column: 1;
+  }
+  .law-list a > span:nth-child(2) {
+    grid-column: 1;
+  }
+  .law-list svg {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .law-filter {
+    width: 100%;
+  }
+  .law-filter input {
+    width: 100%;
+  }
+  .law-citation dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .law-citation dd {
+    margin-bottom: 9px;
+  }
+  .law-heading {
+    margin-bottom: 20px;
+  }
+}
